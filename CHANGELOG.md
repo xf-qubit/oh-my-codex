@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.22.66] - 2026-12-12
+
+### Fixed
+
+- Task sizing and team decomposition now count Han, Hiragana, and Katakana characters individually, preserving embedded Latin words ([#4456](https://github.com/Yeachan-Heo/oh-my-codex/pull/4456)). Korean and other non-CJK tokens retain whitespace-based counting. Triage routing is unchanged.
+
+### Contributors
+
+Thanks to @Yeachan-Heo.
+
+**Full Changelog**: https://github.com/Yeachan-Heo/oh-my-codex/compare/v0.22.65...v0.22.66
+
 ## [0.22.65] - 2026-12-12
 
 Patch release includes Desktop OMX hook dispatch, native child reopen preservation, and HTML entity decoding fixes.
