@@ -6,7 +6,7 @@ All notable changes to this project are documented in this file.
 
 ### Fixed
 
-- Task sizing and team decomposition now count words in Chinese, Japanese, and Korean prompts even when words lack spaces ([#4456](https://github.com/Yeachan-Heo/oh-my-codex/pull/4456)). Triage still counts words by splitting on whitespace.
+- Task sizing and team decomposition now count Han, Hiragana, and Katakana characters individually, preserving embedded Latin words ([#4456](https://github.com/Yeachan-Heo/oh-my-codex/pull/4456)). Korean and other non-CJK tokens retain whitespace-based counting. Triage routing is unchanged.
 
 ### Contributors
 

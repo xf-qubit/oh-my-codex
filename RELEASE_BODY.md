@@ -4,7 +4,7 @@ Released: 2026-12-12
 
 ## Highlights
 
-Task sizing and team decomposition now use CJK-aware word counts. A long Chinese, Japanese, or Korean prompt without spaces no longer counts as a single word in those decisions.
+Task sizing and team decomposition now count Han, Hiragana, and Katakana characters individually, preserving embedded Latin words. Korean and other non-CJK tokens retain whitespace-based counting.
 
 ## Compatibility
 
